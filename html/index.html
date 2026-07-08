@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نُور للإبداع الرقمي | حلول احترافية لتنمية أعمالك</title>
+    <meta
+      name="description"
+      content="صفحة هبوط احترافية تعرض خدماتك بوضوح وتساعدك على تحويل الزوار إلى عملاء مع تصميم متجاوب وسهل التعديل."
+    />
+    <meta
+      name="keywords"
+      content="landing page, تصميم موقع, خدمات احترافية, صفحة هبوط, تسويق رقمي"
+    />
+    <meta property="og:title" content="نُور للإبداع الرقمي" />
+    <meta
+      property="og:description"
+      content="صفحة هبوط حديثة تعكس هوية مشروعك وتجمع بين الجاذبية والاحترافية."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="index.html" />
+    <style>
+      :root {
+        --bg: #f4f7fb;
+        --surface: #ffffff;
+        --primary: #1d4ed8;
+        --primary-dark: #163f97;
+        --accent: #14b8a6;
+        --text: #152238;
+        --muted: #5f6d83;
+        --border: #e5ebf2;
+        --shadow: 0 18px 50px rgba(29, 78, 216, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        color: var(--text);
+        background: linear-gradient(135deg, #f8fbff 0%, var(--bg) 100%);
+        line-height: 1.7;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      .container {
+        width: min(1180px, calc(100% - 2rem));
+        margin: 0 auto;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.9rem 1.25rem;
+        border-radius: 999px;
+        font-weight: 700;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease,
+          background 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn-primary {
+        background: linear-gradient(90deg, var(--primary), var(--accent));
+        color: white;
+        box-shadow: 0 12px 30px rgba(20, 184, 166, 0.2);
+      }
+
+      .btn-secondary {
+        background: white;
+        color: var(--primary-dark);
+        border: 1px solid var(--border);
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(229, 235, 242, 0.8);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem 0;
+      }
+
+      .brand {
+        font-size: 1.2rem;
+        font-weight: 800;
+        letter-spacing: 0.02em;
+      }
+
+      .brand span {
+        color: var(--primary);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 1.2rem;
+        align-items: center;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        font-weight: 600;
+      }
+
+      .nav-links a:hover {
+        color: var(--primary);
+      }
+
+      .menu-btn {
+        display: none;
+        border: 0;
+        background: var(--primary);
+        color: white;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      .hero {
+        padding: 4.5rem 0 3rem;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: center;
+        gap: 2rem;
+      }
+
+      .badge {
+        display: inline-block;
+        background: rgba(20, 184, 166, 0.12);
+        color: var(--accent);
+        padding: 0.45rem 0.8rem;
+        border-radius: 999px;
+        font-weight: 700;
+        margin-bottom: 1rem;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 3vw, 3rem);
+        line-height: 1.25;
+        margin: 0 0 1rem;
+      }
+
+      .hero p {
+        font-size: 1.05rem;
+        color: var(--muted);
+        margin: 0 0 1.4rem;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-bottom: 1.4rem;
+      }
+
+      .hero-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 1.2rem;
+        box-shadow: var(--shadow);
+      }
+
+      .hero-card h3 {
+        margin: 0 0 0.5rem;
+      }
+
+      .hero-card ul {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        color: var(--muted);
+      }
+
+      .hero-card li {
+        padding: 0.3rem 0;
+      }
+
+      .hero-card li::before {
+        content: "✓";
+        color: var(--accent);
+        margin-left: 0.35rem;
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.75rem;
+        margin-top: 1rem;
+      }
+
+      .stat {
+        background: rgba(255, 255, 255, 0.75);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 0.9rem;
+        text-align: center;
+      }
+
+      .stat strong {
+        display: block;
+        font-size: 1.15rem;
+        color: var(--primary);
+      }
+
+      section {
+        padding: 3rem 0;
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 1.5rem;
+      }
+
+      .section-title h2 {
+        margin: 0 0 0.4rem;
+        font-size: 1.7rem;
+      }
+
+      .section-title p {
+        color: var(--muted);
+        margin: 0;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        padding: 1.4rem;
+        box-shadow: var(--shadow);
+      }
+
+      .card h3 {
+        margin: 0 0 0.4rem;
+      }
+
+      .card p {
+        color: var(--muted);
+        margin: 0;
+      }
+
+      .about {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 1.4rem;
+        align-items: center;
+      }
+
+      .about-panel {
+        background: linear-gradient(
+          135deg,
+          rgba(29, 78, 216, 0.08),
+          rgba(20, 184, 166, 0.09)
+        );
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 1.4rem;
+      }
+
+      .testimonial {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 1.2rem;
+        box-shadow: var(--shadow);
+      }
+
+      .testimonial .who {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 1rem;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .contact-wrap {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 1.2rem;
+      }
+
+      .contact-box {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 1.4rem;
+        box-shadow: var(--shadow);
+      }
+
+      form {
+        display: grid;
+        gap: 0.85rem;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 0.9rem 1rem;
+        font: inherit;
+        background: #fbfdff;
+      }
+
+      textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      .footer {
+        padding: 1.4rem 0 2rem;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      @media (max-width: 900px) {
+        .hero-grid,
+        .about,
+        .contact-wrap {
+          grid-template-columns: 1fr;
+        }
+
+        .grid-3 {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 680px) {
+        .nav-links {
+          display: none;
+          flex-direction: column;
+          position: absolute;
+          top: 70px;
+          right: 1rem;
+          left: 1rem;
+          background: white;
+          padding: 1rem;
+          border: 1px solid var(--border);
+          border-radius: 16px;
+          box-shadow: var(--shadow);
+        }
+
+        .nav-links.open {
+          display: flex;
+        }
+
+        .menu-btn {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        .stats,
+        .grid-3 {
+          grid-template-columns: 1fr;
+        }
+
+        .hero {
+          padding-top: 2.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a href="#home" class="brand">نُور <span>للخدمات</span></a>
+        <button class="menu-btn" aria-label="فتح القائمة">☰</button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">الرئيسية</a>
+          <a href="#about">من نحن</a>
+          <a href="#services">الخدمات</a>
+          <a href="#testimonials">آراء العملاء</a>
+          <a href="#contact">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="badge">حلول احترافية تُحوّل الزوار إلى عملاء</span>
+            <h1>نصنع تجربة رقمية قوية تعكس قيم مشروعك وتزيد من ثقة العملاء.</h1>
+            <p>
+              من التصميم إلى التنفيذ، نوفر لك واجهة احترافية، محتوى واضح، وسير
+              عمل سهل لإدارة موقعك بسرعة وفعالية.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">احجز استشارة مجانية</a>
+              <a href="#services" class="btn btn-secondary">استكشف خدماتنا</a>
+            </div>
+            <div class="stats">
+              <div class="stat">
+                <strong>+95%</strong>
+                <span>رضا العملاء</span>
+              </div>
+              <div class="stat">
+                <strong>24/7</strong>
+                <span>دعم سريع</span>
+              </div>
+              <div class="stat">
+                <strong>100%</strong>
+                <span>تجاوب مع الجوال</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h3>لماذا تختارنا؟</h3>
+            <ul>
+              <li>تصميم بصري يعكس هويتك ويجذب الانتباه</li>
+              <li>موقع سريع ومرن على الموبايل والكمبيوتر</li>
+              <li>هيكل واضح يُسهل تعديل النصوص والصور</li>
+              <li>تحسينات أساسية لمحركات البحث</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="container about">
+          <div class="about-panel">
+            <div
+              class="section-title"
+              style="text-align: right; margin-bottom: 1rem"
+            >
+              <h2>من نحن</h2>
+              <p>نعمل على تحويل الأفكار إلى منصات رقمية فعالة ومؤثرة.</p>
+            </div>
+            <p>
+              نحن فريق يهتم بتقديم حلول رقمية مخصصة تناسب طبيعة عملك، مع تركيز
+              واضح على الثقة، الوضوح، والقدرة على تحويل الزوار إلى عملاء
+              مستعدين.
+            </p>
+            <p>
+              نؤمن أن الموقع الجيد لا يُبنى فقط من خلال الشكل، بل من خلال تجربة
+              المستخدم وسهولة الوصول إلى المعلومات والخدمة.
+            </p>
+          </div>
+          <div class="card">
+            <h3>ما الذي يميزنا؟</h3>
+            <p>
+              نضع نصب أعيننا احتياجات جمهورك، ونصمم محتوى واضحًا ومرئيًا يبرز
+              مزاياك في ثوانٍ قليلة، مع مراعاة السرعة والتجربة عبر جميع الأجهزة.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="container">
+          <div class="section-title">
+            <h2>خدماتنا</h2>
+            <p>مقاربة متكاملة تساعدك على بناء حضور رقمي احترافي.</p>
+          </div>
+          <div class="grid-3">
+            <article class="card">
+              <h3>تصميم صفحات هبوط</h3>
+              <p>
+                صفحات جذابة ومركزة على التحويل، تجمع بين السهولة والاحترافية.
+              </p>
+            </article>
+            <article class="card">
+              <h3>تطوير واجهات حديثة</h3>
+              <p>
+                مواقع سريعة ومتجاوبة تناسب الموبايل والكمبيوتر وتبدو ممتازة في
+                كل شاشة.
+              </p>
+            </article>
+            <article class="card">
+              <h3>تحسين SEO</h3>
+              <p>
+                هيكلة مناسبة لمحركات البحث ونسخة مهنية من المحتوى تسهل الظهور.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <div class="container">
+          <div class="section-title">
+            <h2>آراء العملاء</h2>
+            <p>تجارب حقيقية تعكس قيمة العمل الجيد والاحترافية.</p>
+          </div>
+          <div class="grid-3">
+            <article class="testimonial">
+              <p>
+                “الصفحة لم تعكس فقط مشروعنا، بل حسّنت ثقة العملاء بشكل واضح.”
+              </p>
+              <div class="who">
+                <strong>الاستاذة سارة</strong>
+                <span>رائدة أعمال</span>
+              </div>
+            </article>
+            <article class="testimonial">
+              <p>
+                “التصميم احترافي، والتجربة على الجوال ممتازة جدًا، والنتائج كانت
+                أسرع مما توقعت.”
+              </p>
+              <div class="who">
+                <strong>الاستاذ احمد</strong>
+                <span>مالك مشروع</span>
+              </div>
+            </article>
+            <article class="testimonial">
+              <p>
+                “سهولة التعديل والنظام الواضح جعلوا إدارة المحتوى أمراً بسيطاً
+                ومريحاً.”
+              </p>
+              <div class="who">
+                <strong>م.ريم</strong>
+                <span>مديرة تسويق</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container contact-wrap">
+          <div class="contact-box">
+            <h3>تواصل معنا</h3>
+            <p>
+              إذا كنت تريد موقعًا يبرز مشروعك ويُحوّل الزوار إلى عملاء، فابدأ
+              الآن.
+            </p>
+            <p><strong>البريد:</strong> hello@yourbrand.com</p>
+            <p><strong>الهاتف:</strong> +966 555 123 456</p>
+            <p><strong>العنوان:</strong> الرياض – السعودية</p>
+          </div>
+          <div class="contact-box">
+            <form id="contactForm">
+              <input type="text" placeholder="الاسم الكامل" required />
+              <input type="email" placeholder="البريد الإلكتروني" required />
+              <input type="text" placeholder="موضوع الرسالة" required />
+              <textarea placeholder="اكتب رسالتك هنا..." required></textarea>
+              <button type="submit" class="btn btn-primary">
+                إرسال الرسالة
+              </button>
+              <p id="formMessage" class="hidden">
+                تم استلام رسالتك، وسنتواصل معك قريبًا.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          © <span id="year"></span> نُور للإبداع الرقمي. جميع الحقوق محفوظة.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.querySelector(".menu-btn");
+      const navLinks = document.getElementById("navLinks");
+      const form = document.getElementById("contactForm");
+      const formMessage = document.getElementById("formMessage");
+      const year = document.getElementById("year");
+
+      if (year) year.textContent = new Date().getFullYear();
+
+      if (menuBtn && navLinks) {
+        menuBtn.addEventListener("click", () => {
+          navLinks.classList.toggle("open");
+        });
+      }
+
+      if (form) {
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+          formMessage.classList.remove("hidden");
+          form.reset();
+        });
+      }
+    </script>
+  </body>
+</html>

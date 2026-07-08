@@ -45,4 +45,5 @@ If you want an admin interface for easy content editing, consider these options:
 If you'd like me to further customize the design, add sample images, or wire this up to a CMS, tell me your preferred colors, example sites you like, or any branding assets.
 
 ---
+
 Created: 2026-07-08
